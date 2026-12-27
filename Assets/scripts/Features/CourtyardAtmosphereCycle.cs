@@ -117,7 +117,7 @@ public sealed class CourtyardAtmosphereCycle : MonoBehaviour
 
         if (sunLight == null)
         {
-            var lights = FindObjectsByType<Light>(FindObjectsSortMode.None);
+            var lights = FindObjectsByType<Light>();
             foreach (var candidate in lights)
             {
                 if (candidate != null && candidate.type == LightType.Directional)
